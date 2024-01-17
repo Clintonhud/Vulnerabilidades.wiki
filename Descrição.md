@@ -16,7 +16,7 @@
 |**References**|
 |...|
 
-#
+# Broken Authentication
 |**Description**|
 | :-----------: |
 |...|
@@ -25,7 +25,7 @@
 |**References**|
 |...|
 
-#
+# Buffer Overflow
 |**Description**|
 | :-----------: |
 |...|
@@ -34,7 +34,7 @@
 |**References**|
 |...|
 
-#
+# Centralized Architecture
 |**Description**|
 | :-----------: |
 |...|
@@ -43,7 +43,7 @@
 |**References**|
 |...|
 
-#
+# Channel Interference
 |**Description**|
 | :-----------: |
 |...|
@@ -52,7 +52,7 @@
 |**References**|
 |...|
 
-#
+# Channel Voice
 |**Description**|
 | :-----------: |
 |...|
@@ -61,7 +61,7 @@
 |**References**|
 |...|
 
-#
+# Communication Overhead
 |**Description**|
 | :-----------: |
 |...|
@@ -69,3 +69,76 @@
 |...|
 |**References**|
 |...|
+
+# Configure Network Repeatedly
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Data Inconsistency
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Data Leak or Breach
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Default Configuration
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Device Spoofing
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Eavesdropping
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Electromagnetic Emanations Leaking
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+# Energy Restraints
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
