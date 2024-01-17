@@ -7,3 +7,65 @@
 |**References**|
 |...|
 
+# Account Lockout
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
+
+#
+|**Description**|
+| :-----------: |
+|...|
+|**Mitigation**|
+|...|
+|**References**|
+|...|
