@@ -1,0 +1,1 @@
+note:. The known vulnerabilities are based on the lists of vulnerabilities used as reference in issues of weaknesses and threats to systems, such as CWE, WOASP and NIST.
