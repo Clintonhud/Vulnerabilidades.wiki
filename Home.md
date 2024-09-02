@@ -5,5 +5,3 @@ Este catálogo tem como objetivo fornecer um maior entendimento sobre as diferen
 As **categorias com as suas respectivas vulnerabilidades** podem ser encontradas [clicando aqui](https://github.com/Clintonhud/Vulnerabilidades/wiki/1.-Categoria-de-Vulnerabilidades) ou acessadas pelo menu na lateral.
 
 Caso haja interesse em acessar a **listagem geral das vulnerabilidades**, elas podem ser encontradas [clicando aqui](https://github.com/Clintonhud/Vulnerabilidades/wiki/3.-Lista-de-Vulnerabilidades) ou acessadas pelo menu lateral.
-
-Este catálogo apresenta um conjunto de vulnerabilidades baseadas em evidencias e prospectadas no contexto de uma dissertação de mestrado. A obra está disponível em: [_Dissertação em Andamento_]
