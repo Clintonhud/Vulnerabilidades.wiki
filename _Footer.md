@@ -1,0 +1,1 @@
+Este catálogo apresenta um conjunto de vulnerabilidades baseadas em evidencias e prospectadas no contexto de uma dissertação de mestrado. A obra está disponível em: [Dissertação em Andamento]
