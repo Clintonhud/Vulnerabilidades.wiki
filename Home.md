@@ -1,6 +1,6 @@
 # Bem‐Vindo ao Catálogo de Vulnerabilidades IoT
 
-Este catálogo tem como objetivo fornecer um maior entendimento sobre as diferentes vulnerabilidades de segurança que existem em sistemas de software IoT. Com a intenção de compartilhar essas informações com profissionais da prática, permitindo a adoção de estratégias preventivas baseadas no conhecimento prévio de vulnerabilidades que afetam os sistemas IoT. Ele apresenta uma compilação de vulnerabilidades comumente encontradas em sistemas de software IoT e evidênciadas tanto em trabalhos da literatura técnica quanto em portais de projetos providos por empresas da área. 
+Este catálogo tem como objetivo fornecer um maior entendimento sobre as diferentes vulnerabilidades de segurança que existem em sistemas de software IoT. Com a intenção de compartilhar essas informações com profissionais da prática, permitindo a adoção de estratégias preventivas baseadas no conhecimento prévio de vulnerabilidades que afetam os sistemas IoT. Ele apresenta uma compilação de vulnerabilidades comumente encontradas em sistemas de software IoT e evidenciadas tanto em trabalhos da literatura técnica quanto em portais de projetos providos por empresas da área. 
 
 O catálogo classifica as vulnerabilidades em categorias específicas, sendo elas **Aplicação**, **Dispositivo**, **Rede** e **Peopleware**, com informações sobre cada categoria e as possíveis recomendações para mitigação de cada uma das vulnerabilidades identificadas dentro desse conjunto de dados.
 
