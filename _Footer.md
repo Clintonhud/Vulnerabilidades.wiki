@@ -1,1 +1,1 @@
-Este catálogo apresenta um conjunto de vulnerabilidades baseadas em evidências e prospectadas no contexto de uma dissertação de mestrado. A obra está disponível em: [Dissertação em Andamento]
+Este catálogo apresenta um conjunto de vulnerabilidades baseadas em evidências e prospectadas no contexto de uma dissertação de mestrado. A obra está disponível em: https://www.cos.ufrj.br/index.php/pt-BR/publicacoes-pesquisa/details/15/3218
